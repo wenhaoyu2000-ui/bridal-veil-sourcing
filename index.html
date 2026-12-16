@@ -13,30 +13,69 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": ["ProfessionalService", "Organization"],
-    "name": "Bridal Veil Sourcing",
-    "url": "https://bridal-veil-sourcing.pages.dev/",
-    "email": "jason.yu2026sz@gmail.com",
-    "description": "China-based bridal veil sourcing, private label coordination, and on-site quality control for UK, US, Canadian, and European bridal brands and wholesalers.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Suzhou",
-      "addressRegion": "Jiangsu",
-      "addressCountry": "CN"
-    },
-    "areaServed": [
-      "United Kingdom",
-      "United States",
-      "Canada",
-      "Europe"
-    ],
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "name": "Jason Yu",
-      "email": "jason.yu2026sz@gmail.com",
-      "contactType": "sales",
-      "availableLanguage": ["English"]
-    }
+    "@graph": [
+      {
+        "@type": ["ProfessionalService", "Organization"],
+        "@id": "https://bridal-veil-sourcing.pages.dev/#organization",
+        "name": "Bridal Veil Sourcing",
+        "url": "https://bridal-veil-sourcing.pages.dev/",
+        "email": "jason.yu2026sz@gmail.com",
+        "description": "China-based bridal veil sourcing, private label coordination, and on-site quality control for UK, US, Canadian, Australian, and European bridal brands and wholesalers.",
+        "sameAs": [
+          "https://github.com/wenhaoyu2000-ui/bridal-veil-sourcing"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Suzhou",
+          "addressRegion": "Jiangsu",
+          "addressCountry": "CN"
+        },
+        "areaServed": [
+          "United Kingdom",
+          "United States",
+          "Canada",
+          "Europe",
+          "Australia"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "name": "Jason Yu",
+          "email": "jason.yu2026sz@gmail.com",
+          "contactType": "sales",
+          "availableLanguage": ["English"]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://bridal-veil-sourcing.pages.dev/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Where can bridal brands source private label bridal veils in China?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Suzhou is China’s primary hub for bridalwear and bridal accessories manufacturing. Working with a Suzhou-based sourcing partner allows international brands to access specialized veil workshops, custom lace suppliers, and on-site quality inspection without maintaining a local office."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What customisation options are available for wholesale bridal veils?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Depending on order volume and supplier capabilities, options include custom veil lengths (from fingertip to cathedral), extra-sheer soft bridal tulle, cut edge, satin ribbon or satin cord edges, hand-sewn metal combs, scattered pearls, and custom lace appliqués."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is bridal veil quality checked before shipment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every bulk order undergoes physical inspection prior to packing, covering tulle flaw checks, shade consistency against approved swatches, edge stitching tension, comb attachment security, and private label packaging accuracy."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>

@@ -1,0 +1,31 @@
+# Bridal Veil Sourcing — China B2B Bridal Veil Sourcing & Quality Control Partner
+
+Official website: **https://bridal-veil-sourcing.pages.dev/**
+
+Independent bridal veil sourcing, custom product development, private-label (OEM / ODM) coordination, and on-site pre-shipment quality control partner operating across Suzhou's bridal manufacturing cluster in Jiangsu, China. Serving bridal brands, boutiques, and wholesalers in the United Kingdom, Australia, United States, Canada, and Europe.
+
+## Contact & Entity Information
+- **Brand Name:** Bridal Veil Sourcing
+- **Contact Person:** Jason Yu
+- **Business Email:** jason.yu2026sz@gmail.com
+- **Location:** Suzhou, Jiangsu, China (GMT+8)
+- **Entity Summary:** `Jason Yu | jason.yu2026sz@gmail.com | Suzhou, China`
+
+## Live Website Pages
+- **Home:** https://bridal-veil-sourcing.pages.dev/
+- **Bridal Veil Collection (9 Categories):** https://bridal-veil-sourcing.pages.dev/collection.html
+- **Customisation & Product Development:** https://bridal-veil-sourcing.pages.dev/customisation.html
+- **Private Label & OEM / ODM Coordination:** https://bridal-veil-sourcing.pages.dev/private-label.html
+- **Sourcing & On-Site Quality Control:** https://bridal-veil-sourcing.pages.dev/sourcing-qc.html
+- **Contact / Request a Quote or Sample:** https://bridal-veil-sourcing.pages.dev/contact.html
+
+## Search & AI Discovery Files
+- **Sitemap:** https://bridal-veil-sourcing.pages.dev/sitemap.xml
+- **Crawler Rules:** https://bridal-veil-sourcing.pages.dev/robots.txt
+- **LLM Entity Summary:** https://bridal-veil-sourcing.pages.dev/llms.txt
+
+## Scope of Services
+- On-the-ground bridal veil sourcing and production coordination across Suzhou's bridal manufacturing cluster
+- Custom bridal veil development (extra-sheer soft bridal tulle, ivory/white shades, cut edge, satin ribbon edge, satin cord edge, hand-sewn metal combs, scattered pearls, lace appliqués, embroidered veils)
+- Private-label and OEM / ODM coordination (woven brand labels, hangtags, branded packaging, buyer design confidentiality)
+- 8-step sourcing workflow and physical on-site pre-shipment quality inspection prior to export
