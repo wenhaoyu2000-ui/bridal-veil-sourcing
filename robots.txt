@@ -7,4 +7,4 @@ Disallow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://YOUR-ACTUAL-PAGES-DEV-DOMAIN/sitemap.xml
+Sitemap: https://bridal-veil-sourcing.pages.dev/sitemap.xml
