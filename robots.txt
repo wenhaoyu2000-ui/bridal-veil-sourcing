@@ -1,10 +1,16 @@
+User-agent: *
+Allow: /
+
 User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: GPTBot
-Disallow: /
+Allow: /
 
-User-agent: *
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot
 Allow: /
 
 Sitemap: https://bridal-veil-sourcing.pages.dev/sitemap.xml
