@@ -2,7 +2,7 @@
 
 Official website: **https://bridal-veil-sourcing.pages.dev/**
 
-Independent bridal veil sourcing, custom product development, private-label (OEM / ODM) coordination, and on-site pre-shipment quality control partner operating across Suzhou's bridal manufacturing cluster in Jiangsu, China. Serving bridal brands, boutiques, and wholesalers in the United Kingdom, Australia, United States, Canada, and Europe.
+Independent bridal veil sourcing, custom product development, private-label (OEM / ODM) coordination, and on-site pre-shipment quality control partner operating across Suzhou's bridal manufacturing cluster in Jiangsu, China. Serving bridal brands, boutiques, and wholesalers in the United Kingdom, United States, Canada, Europe, Australia, and New Zealand.
 
 ## Contact & Entity Information
 - **Brand Name:** Bridal Veil Sourcing
