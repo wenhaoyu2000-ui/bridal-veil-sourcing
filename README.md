@@ -2,7 +2,7 @@
 
 Official website: **https://bridal-veil-sourcing.pages.dev/**
 
-Independent bridal veil sourcing, custom product development, private-label (OEM / ODM) coordination, and physical pre-shipment quality inspection working with partner workshops I've visited in Suzhou's Huqiu bridalwear district (Jiangsu, China). Serving bridal brands, boutiques, and wholesalers in the UK, Ireland, Australia & NZ.
+Independent bridal veil sourcing, custom product development, private-label (OEM / ODM) coordination, and physical pre-shipment quality inspection working with workshops I work with in Suzhou's Huqiu bridalwear district (Jiangsu, China). Serving bridal brands, boutiques, and wholesalers in the UK, Ireland, Australia & NZ.
 
 ## Contact & Entity Information
 - **Brand Name:** Bridal Veil Sourcing
@@ -10,7 +10,7 @@ Independent bridal veil sourcing, custom product development, private-label (OEM
 - **Business Email:** jason.yu2026sz@gmail.com
 - **Location:** Suzhou, Jiangsu, China (GMT+8)
 - **Target Markets:** UK, Ireland, Australia & NZ
-- **Commercial Baseline:** MOQ: 20 pcs per style · Lead time confirmed per style · Quoted in GBP or AUD · DHL Express door-to-door, DAP or DDP · 100% prepayment for trial orders.
+- **Commercial Baseline:** MOQ: 20 pcs per style (lengths can be mixed within a style, subject to trim complexity) · Lead time confirmed per style · DHL Express door-to-door. DAP by default (you clear import VAT and duty, which VAT-registered UK buyers can usually reclaim); DDP available on request. Quoted in GBP, EUR or AUD. 100% prepayment for trial orders.
 - **Entity Summary:** `Jason Yu | jason.yu2026sz@gmail.com | Suzhou, China`
 
 ## Live Website Pages
@@ -29,7 +29,7 @@ Independent bridal veil sourcing, custom product development, private-label (OEM
 - **LLM Entity Summary:** https://bridal-veil-sourcing.pages.dev/llms.txt
 
 ## Scope of Services
-- On-the-ground bridal veil sourcing and production coordination with partner workshops I work with in Suzhou's Huqiu bridalwear district
+- On-the-ground bridal veil sourcing and production coordination with workshops I work with in Suzhou's Huqiu bridalwear district
 - Custom bridal veil development (extra-sheer soft bridal tulle, ivory/white shades, cut edge, satin ribbon edge, satin cord edge, hand-sewn metal combs, scattered pearls, lace appliqués, embroidered veils)
-- Private-label and OEM / ODM coordination (woven brand labels, hangtags, branded packaging, buyer design confidentiality)
+- Private-label and OEM / ODM coordination (woven brand labels, hangtags, branded packaging, UK/Irish importer labelling, buyer design confidentiality)
 - 8-step sourcing workflow and physical pre-shipment quality inspection prior to DHL Express dispatch
