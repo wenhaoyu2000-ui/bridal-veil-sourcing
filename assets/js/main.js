@@ -208,9 +208,9 @@
     var subject = '[Bridal Veil Sourcing] ' + enquiryType + ' - ' + company + ' (' + country + ')';
 
     var bodyLines = [
-      'Hello Bridal Veil Sourcing Team,',
+      'Hello Jason,',
       '',
-      'Please find our B2B bridal veil sourcing enquiry below:',
+      'Please find my B2B bridal veil sourcing enquiry below:',
       '',
       '--- BUYER DETAILS ---',
       'Name: ' + name,
