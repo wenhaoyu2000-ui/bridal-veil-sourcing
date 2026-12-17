@@ -1533,8 +1533,15 @@ textarea.form-control {
   }
 
   .placeholder-frame--hero {
-    aspect-ratio: 16 / 10;
+    aspect-ratio: auto;
+    min-height: 270px;
     max-width: 640px;
+  }
+
+  .placeholder-frame--wide,
+  .placeholder-frame--card {
+    aspect-ratio: auto;
+    min-height: 235px;
   }
 }
 
