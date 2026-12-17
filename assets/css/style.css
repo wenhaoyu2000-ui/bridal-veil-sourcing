@@ -1281,6 +1281,182 @@ textarea.form-control {
 }
 
 /* ==========================================================================
+   B2B Commercial Conversion Sections (Compliance, Terms & Silhouette Matrix)
+   ========================================================================== */
+.compliance-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.compliance-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-gold);
+  padding: 2rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.compliance-card:hover {
+  border-color: var(--accent-gold);
+  box-shadow: var(--shadow-subtle);
+}
+
+.compliance-card__kicker {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-gold-dark);
+  margin-bottom: 0.7rem;
+}
+
+.compliance-card h3 {
+  font-size: 1.42rem;
+  margin-bottom: 0.75rem;
+}
+
+.compliance-card p {
+  font-size: 0.93rem;
+  line-height: 1.74;
+}
+
+.terms-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.term-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  border-top: 2px solid var(--accent-gold);
+  padding: 1.85rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.term-card:hover {
+  border-color: var(--accent-gold);
+  box-shadow: var(--shadow-subtle);
+}
+
+.term-card__label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-gold-dark);
+  margin-bottom: 0.75rem;
+}
+
+.term-card__value {
+  font-family: var(--font-serif);
+  font-size: 1.7rem;
+  font-weight: 500;
+  color: var(--text-charcoal);
+  line-height: 1.22;
+  margin-bottom: 0.75rem;
+}
+
+.term-card__detail {
+  font-size: 0.89rem;
+  line-height: 1.68;
+  color: var(--text-muted);
+}
+
+.terms-disclaimer {
+  margin-top: 1.75rem;
+  padding: 1rem 1.35rem;
+  background-color: var(--bg-warm-grey);
+  border-left: 3px solid var(--accent-gold);
+  font-size: 0.86rem;
+  color: var(--text-charcoal);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.table-scroll-hint {
+  display: none;
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--accent-gold-dark);
+  margin-bottom: 0.65rem;
+}
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-subtle);
+}
+
+.matrix-table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.matrix-table thead th {
+  background-color: var(--bg-warm-grey);
+  color: var(--text-charcoal);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 1.1rem 1.35rem;
+  border-bottom: 1px solid var(--border-strong);
+  white-space: nowrap;
+}
+
+.matrix-table tbody th,
+.matrix-table tbody td {
+  padding: 1.2rem 1.35rem;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+
+.matrix-table tbody tr:last-child th,
+.matrix-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.matrix-table tbody tr:hover {
+  background-color: var(--bg-ivory);
+}
+
+.matrix-table tbody th {
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 500;
+  color: var(--text-charcoal);
+  white-space: nowrap;
+}
+
+.matrix-table tbody td {
+  color: var(--text-muted);
+}
+
+.matrix-table__length {
+  color: var(--text-charcoal);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
 @media (max-width: 1080px) {
@@ -1292,7 +1468,8 @@ textarea.form-control {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .grid-4 {
+  .grid-4,
+  .terms-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -1346,6 +1523,7 @@ textarea.form-control {
   .contact-layout,
   .transparency-grid,
   .qc-checklist,
+  .compliance-grid,
   .footer-grid {
     grid-template-columns: 1fr;
   }
@@ -1360,6 +1538,12 @@ textarea.form-control {
   }
 }
 
+@media (max-width: 760px) {
+  .table-scroll-hint {
+    display: block;
+  }
+}
+
 @media (min-width: 961px) {
   .nav-mobile-cta {
     display: none !important;
@@ -1370,6 +1554,7 @@ textarea.form-control {
   .grid-3,
   .grid-2,
   .grid-4,
+  .terms-grid,
   .collection-grid,
   .pathways-bar,
   .form-grid,
