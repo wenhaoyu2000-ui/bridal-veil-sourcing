@@ -21,6 +21,7 @@ Independent bridal veil sourcing, custom product development, private-label (OEM
 - **Sourcing & On-Site Quality Control:** https://bridal-veil-sourcing.pages.dev/sourcing-qc.html
 - **Sourcing Guides Directory:** https://bridal-veil-sourcing.pages.dev/guides/
 - **Guide 01 — UK Bridal Veil Labelling:** https://bridal-veil-sourcing.pages.dev/guides/uk-bridal-veil-labelling/
+- **Tool — UK/EU Fibre Labelling & Care-Symbol Checker:** https://bridal-veil-sourcing.pages.dev/tools/fibre-labelling-checker/
 - **Contact / Request a Quote:** https://bridal-veil-sourcing.pages.dev/contact.html
 
 ## Search & AI Discovery Files
