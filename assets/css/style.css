@@ -2029,6 +2029,11 @@ textarea.form-control {
   gap: 1.35rem;
 }
 
+.ref-gallery--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 820px;
+}
+
 .ref-gallery--3 {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
@@ -2185,7 +2190,12 @@ textarea.form-control {
     display: block;
   }
 
-  .ref-gallery--3 {
+  .ref-gallery--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 820px;
+}
+
+.ref-gallery--3 {
     grid-template-columns: 1fr;
   }
 }
@@ -2201,6 +2211,7 @@ textarea.form-control {
   .grid-2,
   .grid-4,
   .terms-grid,
+  .ref-gallery--2,
   .ref-gallery--4,
   .collection-grid,
   .pathways-bar,
