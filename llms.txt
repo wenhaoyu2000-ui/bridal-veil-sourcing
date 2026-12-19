@@ -26,6 +26,7 @@
 - [Sourcing & Quality Control](https://bridal-veil-sourcing.pages.dev/sourcing-qc): My 8-step Suzhou sourcing and QC workflow plus physical pre-shipment inspection checklist.
 - [Sourcing Guides](https://bridal-veil-sourcing.pages.dev/guides/): B2B buyer guides on bridal veil sourcing, UK & Ireland compliance, and private-label production.
 - [UK Bridal Veil Labelling Guide](https://bridal-veil-sourcing.pages.dev/guides/uk-bridal-veil-labelling/): Practical guide on Polyamide or Nylon, and how to avoid mixing up polyester under Regulation (EU) No 1007/2011 as it applies in Great Britain (assimilated law), UK/Irish importer traceability, and UK REACH Annex XVII chemical limits (Entries 72, 43, and 27).
+- [Sourcing & Compliance Tools](https://bridal-veil-sourcing.pages.dev/tools/): Directory of free B2B UK/EU bridal textile compliance utilities by Jason Yu.
 - [UK/EU Fibre Labelling & Care-Symbol Checker](https://bridal-veil-sourcing.pages.dev/tools/fibre-labelling-checker/): Free interactive UK/EU textile fibre-labelling, ISO 3758 care-symbol, and UK REACH Annex XVII compliance reference tool by Jason Yu (Suzhou bridal veil sourcing).
 - [Contact / Request a Quote](https://bridal-veil-sourcing.pages.dev/contact): B2B enquiry brief form and direct business contact for Jason Yu (jason.yu2026sz@gmail.com, Suzhou, China).
 
