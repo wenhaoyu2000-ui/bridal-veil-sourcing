@@ -20,14 +20,14 @@
 
 ## Website Pages
 - [Home](https://bridal-veil-sourcing.pages.dev/): Overview of China-based bridal veil sourcing, core silhouette specification matrix, commercial terms (MOQ: 20 pcs per style, GBP/EUR/AUD quotes, DHL Express DAP/DDP), UK & Ireland compliance readiness, and FAQ.
-- [Bridal Veil Collection](https://bridal-veil-sourcing.pages.dev/collection.html): Baseline specifications for 9 customisable bridal veil sourcing categories (Cut Edge, Satin Edge, Satin Cord, Cathedral, Chapel, Fingertip, Pearl, Lace Appliqué, and Embroidered Veils).
-- [Customisation & Product Development](https://bridal-veil-sourcing.pages.dev/customisation.html): Tulle softness, ivory/white shades, edge finishes, comb attachments, embellishments, and capability transparency.
-- [Private Label & OEM / ODM](https://bridal-veil-sourcing.pages.dev/private-label.html): Custom woven labels, hangtags, packaging, OEM specification matching, ODM development, UK/Irish importer labelling coordination, and brand confidentiality.
-- [Sourcing & Quality Control](https://bridal-veil-sourcing.pages.dev/sourcing-qc.html): My 8-step Suzhou sourcing and QC workflow plus physical pre-shipment inspection checklist.
+- [Bridal Veil Collection](https://bridal-veil-sourcing.pages.dev/collection): Baseline specifications for 9 customisable bridal veil sourcing categories (Cut Edge, Satin Edge, Satin Cord, Cathedral, Chapel, Fingertip, Pearl, Lace Appliqué, and Embroidered Veils).
+- [Customisation & Product Development](https://bridal-veil-sourcing.pages.dev/customisation): Tulle softness, ivory/white shades, edge finishes, comb attachments, embellishments, and capability transparency.
+- [Private Label & OEM / ODM](https://bridal-veil-sourcing.pages.dev/private-label): Custom woven labels, hangtags, packaging, OEM specification matching, ODM development, UK/Irish importer labelling coordination, and brand confidentiality.
+- [Sourcing & Quality Control](https://bridal-veil-sourcing.pages.dev/sourcing-qc): My 8-step Suzhou sourcing and QC workflow plus physical pre-shipment inspection checklist.
 - [Sourcing Guides](https://bridal-veil-sourcing.pages.dev/guides/): B2B buyer guides on bridal veil sourcing, UK & Ireland compliance, and private-label production.
 - [UK Bridal Veil Labelling Guide](https://bridal-veil-sourcing.pages.dev/guides/uk-bridal-veil-labelling/): Practical guide on Polyamide or Nylon, and how to avoid mixing up polyester under Regulation (EU) No 1007/2011 as it applies in Great Britain (assimilated law), UK/Irish importer traceability, and UK REACH Annex XVII chemical limits (Entries 72, 43, and 27).
 - [UK/EU Fibre Labelling & Care-Symbol Checker](https://bridal-veil-sourcing.pages.dev/tools/fibre-labelling-checker/): Free interactive UK/EU textile fibre-labelling, ISO 3758 care-symbol, and UK REACH Annex XVII compliance reference tool by Jason Yu (Suzhou bridal veil sourcing).
-- [Contact / Request a Quote](https://bridal-veil-sourcing.pages.dev/contact.html): B2B enquiry brief form and direct business contact for Jason Yu (jason.yu2026sz@gmail.com, Suzhou, China).
+- [Contact / Request a Quote](https://bridal-veil-sourcing.pages.dev/contact): B2B enquiry brief form and direct business contact for Jason Yu (jason.yu2026sz@gmail.com, Suzhou, China).
 
 ## Direct Entity Summary
 Jason Yu | jason.yu2026sz@gmail.com | Suzhou, China

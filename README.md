@@ -15,14 +15,14 @@ Independent bridal veil sourcing, custom product development, private-label (OEM
 
 ## Live Website Pages
 - **Home:** https://bridal-veil-sourcing.pages.dev/
-- **Bridal Veil Collection (9 Categories):** https://bridal-veil-sourcing.pages.dev/collection.html
-- **Customisation & Product Development:** https://bridal-veil-sourcing.pages.dev/customisation.html
-- **Private Label & OEM / ODM Coordination:** https://bridal-veil-sourcing.pages.dev/private-label.html
-- **Sourcing & On-Site Quality Control:** https://bridal-veil-sourcing.pages.dev/sourcing-qc.html
+- **Bridal Veil Collection (9 Categories):** https://bridal-veil-sourcing.pages.dev/collection
+- **Customisation & Product Development:** https://bridal-veil-sourcing.pages.dev/customisation
+- **Private Label & OEM / ODM Coordination:** https://bridal-veil-sourcing.pages.dev/private-label
+- **Sourcing & On-Site Quality Control:** https://bridal-veil-sourcing.pages.dev/sourcing-qc
 - **Sourcing Guides Directory:** https://bridal-veil-sourcing.pages.dev/guides/
 - **Guide 01 — UK Bridal Veil Labelling:** https://bridal-veil-sourcing.pages.dev/guides/uk-bridal-veil-labelling/
 - **Tool — UK/EU Fibre Labelling & Care-Symbol Checker:** https://bridal-veil-sourcing.pages.dev/tools/fibre-labelling-checker/
-- **Contact / Request a Quote:** https://bridal-veil-sourcing.pages.dev/contact.html
+- **Contact / Request a Quote:** https://bridal-veil-sourcing.pages.dev/contact
 
 ## Search & AI Discovery Files
 - **Sitemap:** https://bridal-veil-sourcing.pages.dev/sitemap.xml
