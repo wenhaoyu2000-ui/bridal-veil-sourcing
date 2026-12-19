@@ -73,6 +73,7 @@
           <li><a href="/private-label">Private Label</a></li>
           <li><a href="/sourcing-qc">Sourcing &amp; QC</a></li>
           <li><a href="/guides/">Guides</a></li>
+          <li><a href="/tools/" aria-current="page">Tools</a></li>
           <li><a href="/contact">Contact</a></li>
         </ul>
         <a class="btn btn--primary btn--sm nav-mobile-cta" href="/contact">Request a Quote</a>
@@ -97,7 +98,7 @@
         <nav class="breadcrumb" aria-label="Breadcrumb">
           <a href="/">Home</a>
           <span aria-hidden="true">/</span>
-          <a href="/guides/">Sourcing Guides</a>
+          <a href="/tools/">Tools</a>
           <span aria-hidden="true">/</span>
           <span aria-current="page">Fibre Labelling Checker</span>
         </nav>
@@ -140,6 +141,7 @@
                 <option value="Polyamide">Polyamide (recommended for UK &amp; EU consistency)</option>
                 <option value="Nylon">Nylon (also legally permitted in UK &amp; Ireland)</option>
               </select>
+              <span class="form-note tool-field-hint" id="polyamide-disabled-hint" hidden>Applies to Entry 30 (Polyamide / Nylon) only &mdash; disabled for the selected fibre.</span>
             </div>
 
             <div class="form-group" style="margin-top: 1.15rem;">
@@ -189,7 +191,7 @@
               <div class="label-preview__kicker">Recommended Sewn-In / Hangtag Wording</div>
               <div class="label-preview__fibre" id="out-fibre-lines">100% Polyamide</div>
               <div class="label-preview__meta" id="out-statute-note">Statutory basis: UK-retained Regulation (EU) No 1007/2011, Annex I Entry 30.</div>
-              <div class="label-preview__cn" id="out-cn-note" hidden></div>
+              <div class="label-preview__cn" id="out-cn-note" lang="zh-Hans" translate="no" hidden></div>
               <div class="label-preview__importer" id="out-importer-line">Imported by: [Your UK/Irish Legal Entity Name &amp; Registered Address]</div>
             </div>
 
@@ -312,28 +314,28 @@
       <div class="container">
         <div class="pack-card">
           <div class="pack-card__main">
-            <span class="eyebrow">Module 03 &middot; Print-Ready Templates</span>
+            <span class="eyebrow">Module 03 &middot; Early Access &middot; Custom Print-Ready Pack</span>
             <h2>Bilingual Print-Ready Wash-Label &amp; Compliance Pack</h2>
-            <p class="section-lead">Need print-ready artwork files to hand straight to your label printer or Suzhou workshop without hiring a compliance designer from scratch? I am preparing a practical template pack covering EN, EN+FR, EN+DE, and EN+CN handover sheets.</p>
+            <p class="section-lead">Need print-ready artwork files prepared directly to your brand&rsquo;s fabrics, label dimensions, and languages without hiring a compliance designer from scratch? Request Early Access for a Custom Print-Ready Pack tailored to your specifications across EN, EN+FR, EN+DE, and EN+CN workshop handover sheets.</p>
             <ul class="check-list">
-              <li>Editable print-ready care-label layouts sized for satin sewn-in tags &amp; bridal hangtags</li>
-              <li>Clean ISO 3758 care symbol sets paired with Polyamide, Polyester, Silk, Cotton, Viscose, and blend wording</li>
-              <li>Pre-spaced UK/Irish importer name &amp; registered address blocks</li>
+              <li>Custom print-ready care-label layouts sized to your satin sewn-in tags &amp; bridal hangtags</li>
+              <li>Clean ISO 3758 care symbol sets matched to your exact Polyamide, Polyester, Silk, Cotton, Viscose, or blend fabrics</li>
+              <li>Pre-formatted UK/Irish importer legal entity name &amp; registered address blocks</li>
               <li>Bilingual English&ndash;Chinese workshop instruction sheet to prevent Polyamide/Polyester mix-ups and comb-plating issues</li>
             </ul>
           </div>
 
           <div class="pack-card__aside">
-            <span class="pack-price__kicker">One-Time Digital Pack</span>
+            <span class="pack-price__kicker">Early Access &middot; Custom Print-Ready Pack</span>
             <div class="pack-price__amount">$29 <span>one-time</span></div>
-            <p class="pack-price__note">Direct invoice or early-access waitlist via email. No subscription, no automated checkout yet&mdash;I reply personally within 1 business day.</p>
+            <p class="pack-price__note">Prepared directly to match your chosen fabrics, tag sizes, and brand requirements. No automated checkout&mdash;email me directly to confirm your details and receive an invoice within 1 business day.</p>
 
             <div class="pack-actions">
-              <a class="btn btn--primary" id="pack-mailto-btn" href="mailto:jason.yu2026sz@gmail.com?subject=Invoice%20%2F%20Waitlist%3A%20Bilingual%20Wash-Label%20%26%20Compliance%20Pack%20(%2429)&amp;body=Hi%20Jason%2C%0A%0AI%20would%20like%20to%20request%20an%20invoice%20%2F%20join%20the%20waitlist%20for%20the%20Bilingual%20Print-Ready%20Wash-Label%20%26%20Compliance%20Pack%20(%2429%20one-time).%0A%0ABrand%20%2F%20Company%3A%20%0ACountry%3A%20%0ALabel%20Languages%20Needed%20(EN%20%2F%20EN%2BFR%20%2F%20EN%2BDE%20%2F%20EN%2BCN)%3A%20%0APrimary%20Fabrics%3A%20%0A">Request Invoice / Join Waitlist</a>
-              <button class="btn btn--outline" type="button" id="copy-pack-btn">Copy Email Request</button>
+              <a class="btn btn--primary" id="pack-mailto-btn" href="mailto:jason.yu2026sz@gmail.com?subject=Early%20Access%20%2F%20Invoice%3A%20Custom%20Print-Ready%20Wash-Label%20%26%20Compliance%20Pack%20(%2429)&amp;body=Hi%20Jason%2C%0A%0AI%20would%20like%20to%20request%20Early%20Access%20for%20a%20Custom%20Print-Ready%20Wash-Label%20%26%20Compliance%20Pack%20(%2429%20one-time).%0A%0ABrand%20%2F%20Company%3A%20%0ACountry%3A%20%0ALabel%20Languages%20Needed%20(EN%20%2F%20EN%2BFR%20%2F%20EN%2BDE%20%2F%20EN%2BCN)%3A%20%0APrimary%20Fabrics%3A%20%0A">Request Early Access / Custom Pack</a>
+              <button class="btn btn--outline" type="button" id="copy-pack-btn">Copy Pack Email Request</button>
             </div>
             <p class="copy-feedback" id="pack-copy-feedback" role="status" style="min-height: 1.2rem; margin-top: 0.65rem;"></p>
-            <p class="form-note" style="margin-top: 0.35rem;">Prefer webmail? Click <strong>Copy Email Request</strong> and email <a href="mailto:jason.yu2026sz@gmail.com" style="text-decoration: underline; text-underline-offset: 3px; color: var(--text-charcoal); font-weight: 500;">jason.yu2026sz@gmail.com</a> directly.</p>
+            <p class="form-note" style="margin-top: 0.35rem;">Prefer webmail? Click <strong>Copy Pack Email Request</strong> and email <a href="mailto:jason.yu2026sz@gmail.com" style="text-decoration: underline; text-underline-offset: 3px; color: var(--text-charcoal); font-weight: 500;">jason.yu2026sz@gmail.com</a> directly.</p>
           </div>
         </div>
       </div>
@@ -376,6 +378,7 @@
             <li><a href="/private-label">Private Label &amp; OEM / ODM</a></li>
             <li><a href="/sourcing-qc">Sourcing &amp; Quality Control</a></li>
             <li><a href="/guides/">Sourcing Guides</a></li>
+            <li><a href="/tools/">Tools</a></li>
             <li><a href="/tools/fibre-labelling-checker/">Fibre Labelling Checker</a></li>
             <li><a href="/contact">Contact / Request a Quote</a></li>
           </ul>
@@ -407,6 +410,7 @@
     var fibreSelect = document.getElementById('fibre-select');
     var polyamideGroup = document.getElementById('polyamide-style-group');
     var polyamideTerm = document.getElementById('polyamide-term');
+    var polyamideDisabledHint = document.getElementById('polyamide-disabled-hint');
     var metalYes = document.getElementById('metal-yes');
     var metalNo = document.getElementById('metal-no');
     var langSelect = document.getElementById('lang-format');
@@ -462,7 +466,7 @@
         entry: 'Annex I Entry 30 (Polyamide or Nylon)',
         fr: '100% Polyamide',
         de: '100% Polyamid',
-        cn: '车间中文备注：100% 锦纶（尼龙）网纱。英国/爱尔兰法定成分名可写 100% Polyamide 或 100% Nylon，严禁与涤纶（Polyester）混写。',
+        cn: '车间中文备注：100% 锦纶（聚酰胺/尼龙）网纱。英国/爱尔兰法定成分名可写 100% Polyamide 或 100% Nylon，严禁与涤纶（Polyester）混写。',
         icons: ['hand_wash', 'no_bleach', 'no_tumble', 'no_iron', 'dry_clean_gentle'],
         careText: 'ISO 3758 baseline: Hand wash cold (max 30°C) or hang to steam gently. Do not bleach, do not tumble dry, do not press directly with a hot iron. Gentle professional dry clean (P) if embellished.',
         warning: 'Confirm physical roll composition before cutting: Polyamide/Nylon tulle must not be substituted with Polyester without updating the sewn-in label.'
@@ -522,10 +526,10 @@
     var latestSpecPlainText = '';
     var latestPackPlainText = '';
 
-    function copyToClipboard(text, buttonEl, feedbackEl, defaultBtnLabel) {
+    function copyToClipboard(text, buttonEl, feedbackEl, defaultBtnLabel, successMessage) {
       function onCopied() {
         buttonEl.textContent = 'Copied to Clipboard';
-        feedbackEl.textContent = 'Copied. Paste into your spec sheet or email to ' + EMAIL + '.';
+        feedbackEl.textContent = successMessage;
         window.setTimeout(function () {
           buttonEl.textContent = defaultBtnLabel;
         }, 2800);
@@ -560,7 +564,11 @@
       var key = fibreSelect.value;
       var item = FIBRE_DATA[key] || FIBRE_DATA.polyamide;
       var isPolyamide = key === 'polyamide';
-      polyamideGroup.hidden = !isPolyamide;
+      polyamideTerm.disabled = !isPolyamide;
+      polyamideGroup.classList.toggle('tool-field--disabled', !isPolyamide);
+      if (polyamideDisabledHint) {
+        polyamideDisabledHint.hidden = isPolyamide;
+      }
 
       var enLine = isPolyamide ? ('100% ' + polyamideTerm.value) : item.en;
       var lang = langSelect.value;
@@ -634,17 +642,17 @@
       latestSpecPlainText = specParts.join('\n');
 
       // Sync monetisation pack mailto & copy body with user's current selections
-      var packSubject = 'Invoice / Waitlist: Bilingual Wash-Label & Compliance Pack ($29)';
+      var packSubject = 'Early Access / Invoice: Custom Print-Ready Wash-Label & Compliance Pack ($29)';
       var packBodyLines = [
         'Hi Jason,',
         '',
-        'I would like to request an invoice / join the waitlist for the Bilingual Print-Ready Wash-Label & Compliance Pack ($29 one-time).',
+        'I would like to request Early Access for a Custom Print-Ready Wash-Label & Compliance Pack ($29 one-time) prepared for my fabrics and brand guidelines.',
         '',
         'Brand / Company: ',
         'Country: ',
         'Selected Label Format: ' + lang.replace('_', '+'),
         'Primary Fibre Checked: ' + enLine + (hasMetal ? ' (with metal comb/clip)' : ' (textile only)'),
-        'Notes: '
+        'Tag Size / Brand Notes: '
       ];
       var packBody = packBodyLines.join('\r\n');
       packMailtoBtn.setAttribute(
@@ -662,11 +670,23 @@
     importerInput.addEventListener('input', renderChecker);
 
     copyCheckerBtn.addEventListener('click', function () {
-      copyToClipboard(latestSpecPlainText, copyCheckerBtn, checkerFeedback, 'Copy Spec & Checklist');
+      copyToClipboard(
+        latestSpecPlainText,
+        copyCheckerBtn,
+        checkerFeedback,
+        'Copy Spec & Checklist',
+        'Label wording, ISO 3758 care guidance & compliance checklist copied to clipboard.'
+      );
     });
 
     copyPackBtn.addEventListener('click', function () {
-      copyToClipboard(latestPackPlainText, copyPackBtn, packFeedback, 'Copy Email Request');
+      copyToClipboard(
+        latestPackPlainText,
+        copyPackBtn,
+        packFeedback,
+        'Copy Pack Email Request',
+        'Pack inquiry email copied. Paste into an email to ' + EMAIL + ' to request Early Access.'
+      );
     });
 
     renderChecker();
