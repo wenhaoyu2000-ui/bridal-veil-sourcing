@@ -1,1 +1,676 @@
-<!-- init -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UK/EU Fibre Labelling &amp; Care-Symbol Checker | Bridal Veil Sourcing</title>
+  <meta name="description" content="Free interactive UK/EU textile fibre labelling and ISO 3758 care-symbol checker covering Regulation (EU) No 1007/2011 Annex I (Entries 4, 5, 25, 30, 35) and UK REACH Annex XVII (Entries 72, 43, 27).">
+  <link rel="canonical" href="https://bridal-veil-sourcing.pages.dev/tools/fibre-labelling-checker/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bridal Veil Sourcing">
+  <meta property="og:title" content="UK/EU Fibre Labelling &amp; Care-Symbol Checker | Bridal Veil Sourcing">
+  <meta property="og:description" content="Generate UK/EU statutory fibre-composition tag wording, baseline ISO 3758 care symbols, and UK REACH Annex XVII checks for bridal veils and textiles.">
+  <meta property="og:url" content="https://bridal-veil-sourcing.pages.dev/tools/fibre-labelling-checker/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://bridal-veil-sourcing.pages.dev/#jason-yu",
+        "name": "Jason Yu",
+        "jobTitle": "Independent Bridal Veil Sourcing Partner",
+        "email": "jason.yu2026sz@gmail.com",
+        "url": "https://bridal-veil-sourcing.pages.dev/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Suzhou",
+          "addressRegion": "Jiangsu",
+          "addressCountry": "CN"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://bridal-veil-sourcing.pages.dev/tools/fibre-labelling-checker/#app",
+        "name": "UK/EU Fibre Labelling & Care-Symbol Checker",
+        "url": "https://bridal-veil-sourcing.pages.dev/tools/fibre-labelling-checker/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "en-GB",
+        "description": "Free interactive UK and EU textile fibre labelling, ISO 3758 care-symbol, and UK REACH Annex XVII compliance reference tool for bridal veils and textile accessories.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "GBP"
+        },
+        "author": {
+          "@id": "https://bridal-veil-sourcing.pages.dev/#jason-yu"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand-logo" href="/" aria-label="Bridal Veil Sourcing Home">
+        <span class="brand-logo__title">Bridal Veil Sourcing</span>
+        <span class="brand-logo__sub">Suzhou &middot; China B2B Partner</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/collection.html">Collection</a></li>
+          <li><a href="/customisation.html">Customisation</a></li>
+          <li><a href="/private-label.html">Private Label</a></li>
+          <li><a href="/sourcing-qc.html">Sourcing &amp; QC</a></li>
+          <li><a href="/guides/">Guides</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav-mobile-cta" href="/contact.html">Request a Quote</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn--primary btn--sm nav-desktop-cta" href="/contact.html">Request a Quote</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/guides/">Sourcing Guides</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Fibre Labelling Checker</span>
+        </nav>
+        <span class="eyebrow">Free B2B Compliance Utility</span>
+        <h1>UK/EU Fibre Labelling &amp; Care-Symbol Checker</h1>
+        <p class="page-hero__intro">Draft compliant UK and EU textile fibre-composition wording, baseline ISO 3758 care guidance, and pre-shipment UK REACH Annex XVII checks for bridal veils and textile accessories before printing sewn-in labels or hangtags.</p>
+        <p class="tool-attribution">Source: Jason Yu, Suzhou bridal veil sourcing</p>
+      </div>
+    </section>
+
+    <!-- Module 1: Interactive Checker -->
+    <section class="section" id="interactive-checker">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Module 01 &middot; Interactive Generator</span>
+          <h2>Generate Statutory Fibre Wording &amp; Care Instructions</h2>
+          <p class="section-lead">Select your fabric composition, metal hardware, and bilingual label format below. Everything updates instantly in your browser with zero account sign-up.</p>
+        </div>
+
+        <div class="tool-grid">
+          <!-- Controls Column -->
+          <div class="tool-card">
+            <h3 class="tool-card__heading">Specification Inputs</h3>
+
+            <div class="form-group">
+              <label class="form-label" for="fibre-select">Primary Fibre Composition</label>
+              <select class="form-control" id="fibre-select" name="fibre">
+                <option value="polyamide">Polyamide / Nylon (100% Polyamide tulle &mdash; Annex I Entry 30)</option>
+                <option value="polyester">Polyester (100% Polyester tulle &mdash; Annex I Entry 35)</option>
+                <option value="silk">Silk (100% Silk &mdash; Annex I Entry 4)</option>
+                <option value="cotton">Cotton (100% Cotton &mdash; Annex I Entry 5)</option>
+                <option value="viscose">Viscose (100% Viscose &mdash; Annex I Entry 25)</option>
+                <option value="lace_blend">Lace Blend (70% Polyamide, 30% Polyester)</option>
+              </select>
+            </div>
+
+            <div class="form-group" id="polyamide-style-group" style="margin-top: 1.15rem;">
+              <label class="form-label" for="polyamide-term">Preferred UK/EU Term (Entry 30)</label>
+              <select class="form-control" id="polyamide-term" name="polyamide_term">
+                <option value="Polyamide">Polyamide (recommended for UK &amp; EU consistency)</option>
+                <option value="Nylon">Nylon (also legally permitted in UK &amp; Ireland)</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="margin-top: 1.15rem;">
+              <span class="form-label">Includes Metal Comb, Pin or Clip?</span>
+              <div class="tool-radio-row" role="radiogroup" aria-label="Includes Metal Comb, Pin or Clip">
+                <label class="checkbox-item">
+                  <input type="radio" name="metal_comb" id="metal-yes" value="yes" checked>
+                  Yes (applies UK REACH Entry 27 nickel check)
+                </label>
+                <label class="checkbox-item">
+                  <input type="radio" name="metal_comb" id="metal-no" value="no">
+                  No (textile only)
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin-top: 1.15rem;">
+              <label class="form-label" for="lang-format">Bilingual / Workshop Label Format</label>
+              <select class="form-control" id="lang-format" name="lang_format">
+                <option value="EN">EN &mdash; English (UK &amp; Ireland)</option>
+                <option value="EN_FR">EN + FR &mdash; English &amp; French</option>
+                <option value="EN_DE">EN + DE &mdash; English &amp; German</option>
+                <option value="EN_CN">EN + CN &mdash; English Tag + Chinese Workshop Note</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="margin-top: 1.15rem;">
+              <label class="form-label" for="importer-input">UK / Irish Importer Name &amp; Address (Optional)</label>
+              <input class="form-control" type="text" id="importer-input" name="importer" placeholder="e.g., Mayfair Bridal Ltd, 10 Example St, London W1">
+              <span class="form-note" style="margin-top: 0.2rem;">Included in the live tag preview below for importer traceability planning.</span>
+            </div>
+          </div>
+
+          <!-- Output Column -->
+          <div class="tool-card tool-card--output" aria-live="polite">
+            <div class="tool-output__top">
+              <div>
+                <span class="eyebrow" style="margin-bottom: 0.35rem;">Live Output</span>
+                <h3 class="tool-card__heading" style="margin-bottom: 0;">Compliant Tag Preview &amp; Checklist</h3>
+              </div>
+              <button class="btn btn--primary btn--sm" type="button" id="copy-checker-btn">Copy Spec &amp; Checklist</button>
+            </div>
+            <p class="copy-feedback" id="checker-copy-feedback" role="status" style="min-height: 1.25rem; margin: 0.45rem 0 0.9rem;"></p>
+
+            <!-- Tag Mockup -->
+            <div class="label-preview-box">
+              <div class="label-preview__kicker">Recommended Sewn-In / Hangtag Wording</div>
+              <div class="label-preview__fibre" id="out-fibre-lines">100% Polyamide</div>
+              <div class="label-preview__meta" id="out-statute-note">Statutory basis: UK-retained Regulation (EU) No 1007/2011, Annex I Entry 30.</div>
+              <div class="label-preview__cn" id="out-cn-note" hidden></div>
+              <div class="label-preview__importer" id="out-importer-line">Imported by: [Your UK/Irish Legal Entity Name &amp; Registered Address]</div>
+            </div>
+
+            <!-- ISO 3758 Care Symbols -->
+            <div class="tool-subblock">
+              <h4 class="tool-subblock__title">Baseline ISO 3758 Care Symbols &amp; Guidance</h4>
+              <div class="care-symbols-row" id="out-care-symbols" aria-label="ISO 3758 care symbols"></div>
+              <p class="tool-subblock__text" id="out-care-text"></p>
+            </div>
+
+            <!-- Live Checklist -->
+            <div class="tool-subblock">
+              <h4 class="tool-subblock__title">Pre-Shipment Compliance Checklist</h4>
+              <ul class="check-list tool-checklist" id="out-checklist"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 2: Hardcoded Static HTML Compliance Reference Tables -->
+    <section class="section section--white" id="compliance-reference-tables">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Module 02 &middot; Statutory Reference</span>
+          <h2>UK/EU Fibre Naming &amp; UK REACH Annex XVII Reference Tables</h2>
+          <p class="section-lead">Core statutory entries referenced when preparing sewn-in composition labels, care tags, and pre-shipment material declarations for bridal veils and textile accessories placed on the Great Britain and EU/Irish markets.</p>
+        </div>
+
+        <h3 class="ref-table-heading">1. UK-Retained Regulation (EU) No 1007/2011 &mdash; Annex I Statutory Fibre Names</h3>
+        <p class="table-scroll-hint" aria-hidden="true">Swipe horizontally to view full reference table &rarr;</p>
+        <div class="table-scroll" role="region" aria-label="Regulation (EU) No 1007/2011 Annex I Reference Table" tabindex="0">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th scope="col">Annex I Entry</th>
+                <th scope="col">Statutory Name (EN)</th>
+                <th scope="col">FR / DE Equivalents</th>
+                <th scope="col">Compliance &amp; Bridal Sourcing Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Entry 4</th>
+                <td class="matrix-table__length">Silk</td>
+                <td>Soie / Seide</td>
+                <td>Fibre obtained exclusively from silk-secreting insects. Never apply to glossy polyester satin or imitation silk tulle.</td>
+              </tr>
+              <tr>
+                <th scope="row">Entry 5</th>
+                <td class="matrix-table__length">Cotton</td>
+                <td>Coton / Baumwolle</td>
+                <td>Natural cellulose fibre from cotton bolls. Common in heritage lace trims, embroidery threads, or woven brand labels.</td>
+              </tr>
+              <tr>
+                <th scope="row">Entry 25</th>
+                <td class="matrix-table__length">Viscose</td>
+                <td>Viscose / Viskose</td>
+                <td>Regenerated cellulose fibre obtained by the viscose process. Declare strictly as Viscose rather than generic trade terms.</td>
+              </tr>
+              <tr>
+                <th scope="row">Entry 30</th>
+                <td class="matrix-table__length">Polyamide or Nylon</td>
+                <td>Polyamide / Polyamid</td>
+                <td>Both <strong>100% Polyamide</strong> and <strong>100% Nylon</strong> are legally compliant in the UK and Ireland. <strong>Strictly do not mix up or substitute with Polyester.</strong></td>
+              </tr>
+              <tr>
+                <th scope="row">Entry 35</th>
+                <td class="matrix-table__length">Polyester</td>
+                <td>Polyester / Polyester</td>
+                <td>Synthetic polyester fibre. Must be labelled strictly as <strong>Polyester</strong>&mdash;never as Nylon or Polyamide. For blends, list each fibre in descending order by weight (e.g., 70% Polyamide, 30% Polyester).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="ref-table-heading" style="margin-top: 2.75rem;">2. UK REACH Annex XVII &mdash; Key Restricted Substance Entries</h3>
+        <p class="table-scroll-hint" aria-hidden="true">Swipe horizontally to view full UK REACH table &rarr;</p>
+        <div class="table-scroll" role="region" aria-label="UK REACH Annex XVII Reference Table" tabindex="0">
+          <table class="matrix-table">
+            <thead>
+              <tr>
+                <th scope="col">Annex XVII Entry</th>
+                <th scope="col">Substance</th>
+                <th scope="col">Statutory Limit</th>
+                <th scope="col">Scope for Bridal Veils &amp; Accessories</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Entry 72 (Appendix 12)</th>
+                <td class="matrix-table__length">Formaldehyde</td>
+                <td><strong>&le; 75 mg/kg</strong></td>
+                <td>Applies to clothing and related textile accessories coming into contact with skin, measured per homogeneous material.</td>
+              </tr>
+              <tr>
+                <th scope="row">Entry 43</th>
+                <td class="matrix-table__length">Azo dyes</td>
+                <td><strong>&le; 30 mg/kg</strong> (per listed aromatic amine)</td>
+                <td>Applies to textile and leather articles in direct and prolonged contact with skin, including dyed ivory, champagne, and blush tulle.</td>
+              </tr>
+              <tr>
+                <th scope="row">Entry 27</th>
+                <td class="matrix-table__length">Nickel release</td>
+                <td><strong>&le; 0.5 &mu;g/cm&sup2;/week</strong></td>
+                <td>Applies to metal components (wire combs, hairpins, clips, or metal trims) in direct and prolonged contact with skin.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="article-disclaimer" role="note" style="margin-top: 1.75rem;">
+          <p><em>Note: This tool and reference summary are provided for general B2B sourcing reference only and do not constitute legal advice. Always confirm current labelling and UK REACH obligations with your UK/Irish compliance advisor or an accredited testing laboratory before bulk shipment.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 3: Monetisation Validation Section ($29 Pack — Zero-Backend Invoice / Waitlist) -->
+    <section class="section section--warm" id="compliance-pack">
+      <div class="container">
+        <div class="pack-card">
+          <div class="pack-card__main">
+            <span class="eyebrow">Module 03 &middot; Print-Ready Templates</span>
+            <h2>Bilingual Print-Ready Wash-Label &amp; Compliance Pack</h2>
+            <p class="section-lead">Need print-ready artwork files to hand straight to your label printer or Suzhou workshop without hiring a compliance designer from scratch? I am preparing a practical template pack covering EN, EN+FR, EN+DE, and EN+CN handover sheets.</p>
+            <ul class="check-list">
+              <li>Editable print-ready care-label layouts sized for satin sewn-in tags &amp; bridal hangtags</li>
+              <li>Clean ISO 3758 care symbol sets paired with Polyamide, Polyester, Silk, Cotton, Viscose, and blend wording</li>
+              <li>Pre-spaced UK/Irish importer name &amp; registered address blocks</li>
+              <li>Bilingual English&ndash;Chinese workshop instruction sheet to prevent Polyamide/Polyester mix-ups and comb-plating issues</li>
+            </ul>
+          </div>
+
+          <div class="pack-card__aside">
+            <span class="pack-price__kicker">One-Time Digital Pack</span>
+            <div class="pack-price__amount">$29 <span>one-time</span></div>
+            <p class="pack-price__note">Direct invoice or early-access waitlist via email. No subscription, no automated checkout yet&mdash;I reply personally within 1 business day.</p>
+
+            <div class="pack-actions">
+              <a class="btn btn--primary" id="pack-mailto-btn" href="mailto:jason.yu2026sz@gmail.com?subject=Invoice%20%2F%20Waitlist%3A%20Bilingual%20Wash-Label%20%26%20Compliance%20Pack%20(%2429)&amp;body=Hi%20Jason%2C%0A%0AI%20would%20like%20to%20request%20an%20invoice%20%2F%20join%20the%20waitlist%20for%20the%20Bilingual%20Print-Ready%20Wash-Label%20%26%20Compliance%20Pack%20(%2429%20one-time).%0A%0ABrand%20%2F%20Company%3A%20%0ACountry%3A%20%0ALabel%20Languages%20Needed%20(EN%20%2F%20EN%2BFR%20%2F%20EN%2BDE%20%2F%20EN%2BCN)%3A%20%0APrimary%20Fabrics%3A%20%0A">Request Invoice / Join Waitlist</a>
+              <button class="btn btn--outline" type="button" id="copy-pack-btn">Copy Email Request</button>
+            </div>
+            <p class="copy-feedback" id="pack-copy-feedback" role="status" style="min-height: 1.2rem; margin-top: 0.65rem;"></p>
+            <p class="form-note" style="margin-top: 0.35rem;">Prefer webmail? Click <strong>Copy Email Request</strong> and email <a href="mailto:jason.yu2026sz@gmail.com" style="text-decoration: underline; text-underline-offset: 3px; color: var(--text-charcoal); font-weight: 500;">jason.yu2026sz@gmail.com</a> directly.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Module 4: B2B Sourcing Bridge -->
+    <section class="cta-band">
+      <div class="container cta-band__inner">
+        <div>
+          <span class="eyebrow" style="color: var(--accent-gold); margin-bottom: 0.65rem;">Suzhou On-The-Ground Support</span>
+          <h2>Need Compliant Private-Label Bridal Veils Sourced in Suzhou?</h2>
+          <p>I am based in Suzhou, China and work directly with bridal buyers in the UK &amp; Ireland (also serving Australia &amp; New Zealand) on local physical pre-shipment inspection, de-branding and private-label relabelling, compliant fibre-composition tags, and small-batch bridal veil sourcing (MOQ: 20 pcs per style).</p>
+          <p style="margin-top: 0.75rem; font-size: 0.84rem; color: #B8B2A8;">Source: Jason Yu, Suzhou bridal veil sourcing &middot; <a href="mailto:jason.yu2026sz@gmail.com" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 3px;">jason.yu2026sz@gmail.com</a></p>
+        </div>
+        <div class="btn-group" style="margin-top: 0;">
+          <a class="btn btn--gold" href="https://bridal-veil-sourcing.pages.dev/">Visit Main Sourcing Site</a>
+          <a class="btn btn--outline" href="/contact.html" style="color: #FFFFFF; border-color: rgba(255,255,255,0.45);">Request a Quote</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-logo" href="/">
+            <span class="brand-logo__title">Bridal Veil Sourcing</span>
+            <span class="brand-logo__sub">Suzhou, Jiangsu, China</span>
+          </a>
+          <p style="margin-top: 1rem; font-size: 0.88rem; max-width: 380px;">Independent China-based bridal veil sourcing, product development, private label coordination, and physical pre-shipment inspection for bridal buyers in the UK &amp; Ireland (also serving Australia &amp; New Zealand).</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/collection.html">Bridal Veil Collection</a></li>
+            <li><a href="/customisation.html">Customisation &amp; Development</a></li>
+            <li><a href="/private-label.html">Private Label &amp; OEM / ODM</a></li>
+            <li><a href="/sourcing-qc.html">Sourcing &amp; Quality Control</a></li>
+            <li><a href="/guides/">Sourcing Guides</a></li>
+            <li><a href="/tools/fibre-labelling-checker/">Fibre Labelling Checker</a></li>
+            <li><a href="/contact.html">Contact / Request a Quote</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Direct B2B Contact</h3>
+          <ul class="footer-links">
+            <li>Contact: Jason Yu</li>
+            <li>Email: <a href="mailto:jason.yu2026sz@gmail.com">jason.yu2026sz@gmail.com</a></li>
+            <li>Base: Suzhou, Jiangsu, China (GMT+8)</li>
+            <li>Markets: UK &amp; Ireland (also serving Australia &amp; New Zealand)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Bridal Veil Sourcing. Independent Sourcing &amp; Quality Control Partner.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
+  <script>
+  (function () {
+    'use strict';
+
+    var EMAIL = 'jason.yu2026sz@gmail.com';
+    var fibreSelect = document.getElementById('fibre-select');
+    var polyamideGroup = document.getElementById('polyamide-style-group');
+    var polyamideTerm = document.getElementById('polyamide-term');
+    var metalYes = document.getElementById('metal-yes');
+    var metalNo = document.getElementById('metal-no');
+    var langSelect = document.getElementById('lang-format');
+    var importerInput = document.getElementById('importer-input');
+
+    var outFibreLines = document.getElementById('out-fibre-lines');
+    var outStatuteNote = document.getElementById('out-statute-note');
+    var outCnNote = document.getElementById('out-cn-note');
+    var outImporterLine = document.getElementById('out-importer-line');
+    var outCareSymbols = document.getElementById('out-care-symbols');
+    var outCareText = document.getElementById('out-care-text');
+    var outChecklist = document.getElementById('out-checklist');
+
+    var copyCheckerBtn = document.getElementById('copy-checker-btn');
+    var checkerFeedback = document.getElementById('checker-copy-feedback');
+    var packMailtoBtn = document.getElementById('pack-mailto-btn');
+    var copyPackBtn = document.getElementById('copy-pack-btn');
+    var packFeedback = document.getElementById('pack-copy-feedback');
+
+    var CARE_ICONS = {
+      hand_wash: {
+        label: 'Hand wash max 30°C',
+        svg: '<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 14l3 14h20l3-14"/><path d="M7 18c3-1.5 5 1.5 8 0s5 1.5 8 0 4 1 6 0"/><path d="M18 7v8m-3-5v5m6-4v4"/></svg>'
+      },
+      gentle_wash: {
+        label: 'Mild wash 30°C',
+        svg: '<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 13l3 13h20l3-13"/><path d="M7 17c3-1.5 5 1.5 8 0s5 1.5 8 0 4 1 6 0"/><text x="18" y="24" text-anchor="middle" font-size="8" fill="currentColor" stroke="none" font-family="sans-serif">30</text><line x1="9" y1="30" x2="27" y2="30"/></svg>'
+      },
+      no_bleach: {
+        label: 'Do not bleach',
+        svg: '<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><polygon points="18,7 30,28 6,28"/><line x1="8" y1="9" x2="28" y2="29"/><line x1="28" y1="9" x2="8" y2="29"/></svg>'
+      },
+      no_tumble: {
+        label: 'Do not tumble dry',
+        svg: '<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="7" y="7" width="22" height="22"/><circle cx="18" cy="18" r="8"/><line x1="7" y1="7" x2="29" y2="29"/><line x1="29" y1="7" x2="7" y2="29"/></svg>'
+      },
+      cool_iron: {
+        label: 'Cool iron max 110°C (no steam press)',
+        svg: '<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 14h14l5 12H7c1-5 4-8 10-8h9"/><circle cx="18" cy="22" r="1.4" fill="currentColor" stroke="none"/></svg>'
+      },
+      no_iron: {
+        label: 'Do not iron directly (steam gently)',
+        svg: '<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 14h14l5 12H7c1-5 4-8 10-8h9"/><line x1="8" y1="10" x2="28" y2="28"/><line x1="28" y1="10" x2="8" y2="28"/></svg>'
+      },
+      dry_clean_gentle: {
+        label: 'Gentle dry clean (P)',
+        svg: '<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="18" cy="17" r="10"/><text x="18" y="21" text-anchor="middle" font-size="11" fill="currentColor" stroke="none" font-family="sans-serif">P</text><line x1="9" y1="31" x2="27" y2="31"/></svg>'
+      }
+    };
+
+    var FIBRE_DATA = {
+      polyamide: {
+        entry: 'Annex I Entry 30 (Polyamide or Nylon)',
+        fr: '100% Polyamide',
+        de: '100% Polyamid',
+        cn: '车间中文备注：100% 锦纶（尼龙）网纱。英国/爱尔兰法定成分名可写 100% Polyamide 或 100% Nylon，严禁与涤纶（Polyester）混写。',
+        icons: ['hand_wash', 'no_bleach', 'no_tumble', 'no_iron', 'dry_clean_gentle'],
+        careText: 'ISO 3758 baseline: Hand wash cold (max 30°C) or hang to steam gently. Do not bleach, do not tumble dry, do not press directly with a hot iron. Gentle professional dry clean (P) if embellished.',
+        warning: 'Confirm physical roll composition before cutting: Polyamide/Nylon tulle must not be substituted with Polyester without updating the sewn-in label.'
+      },
+      polyester: {
+        entry: 'Annex I Entry 35 (Polyester)',
+        en: '100% Polyester',
+        fr: '100% Polyester',
+        de: '100% Polyester',
+        cn: '车间中文备注：100% 涤纶网纱。水洗标必须严格标注 100% Polyester，严禁误标为 Nylon 或 Polyamide。',
+        icons: ['hand_wash', 'no_bleach', 'no_tumble', 'cool_iron', 'dry_clean_gentle'],
+        careText: 'ISO 3758 baseline: Hand wash cold (max 30°C). Do not bleach, do not tumble dry. Cool iron (max 110°C) through a pressing cloth or steam vertically. Gentle dry clean (P) permitted.',
+        warning: 'Never label Polyester tulle as Nylon or Polyamide — Annex I Entry 35 requires strict Polyester wording.'
+      },
+      silk: {
+        entry: 'Annex I Entry 4 (Silk)',
+        en: '100% Silk',
+        fr: '100% Soie',
+        de: '100% Seide',
+        cn: '车间中文备注：100% 桑蚕丝（真丝）。仅限纯天然蚕丝面料使用，严禁用于仿真丝涤纶网纱或色丁。',
+        icons: ['hand_wash', 'no_bleach', 'no_tumble', 'cool_iron', 'dry_clean_gentle'],
+        careText: 'ISO 3758 baseline: Specialist gentle dry clean (P) recommended, or cold hand wash with pH-neutral detergent. Do not bleach, do not wring or tumble dry, cool iron on reverse (max 110°C).',
+        warning: 'Verify genuine silk fibre composition (Annex I Entry 4); synthetic satin or tulle cannot carry a Silk declaration.'
+      },
+      cotton: {
+        entry: 'Annex I Entry 5 (Cotton)',
+        en: '100% Cotton',
+        fr: '100% Coton',
+        de: '100% Baumwolle',
+        cn: '车间中文备注：100% 棉（如纯棉蕾丝花边或棉质辅料）。如与网纱拼接，请按实际重量降序分别标注比例。',
+        icons: ['gentle_wash', 'no_bleach', 'no_tumble', 'cool_iron', 'dry_clean_gentle'],
+        careText: 'ISO 3758 baseline: Mild wash at 30°C (or hand wash for delicate bridal lace). Do not bleach, do not tumble dry, reshape flat and cool iron (max 110°C).',
+        warning: 'If cotton lace is sewn onto synthetic tulle, confirm whether the main textile composition requires a multi-fibre breakdown.'
+      },
+      viscose: {
+        entry: 'Annex I Entry 25 (Viscose)',
+        en: '100% Viscose',
+        fr: '100% Viscose',
+        de: '100% Viskose',
+        cn: '车间中文备注：100% 粘胶纤维（Viscose）。英国/欧盟法定成分名须写 Viscose，请勿简写为商业俗称。',
+        icons: ['hand_wash', 'no_bleach', 'no_tumble', 'cool_iron', 'dry_clean_gentle'],
+        careText: 'ISO 3758 baseline: Gentle hand wash cold (viscose weakens when wet) or gentle dry clean (P). Do not bleach, do not tumble dry, cool iron on reverse (max 110°C).',
+        warning: 'Declare strictly as Viscose (Annex I Entry 25) and avoid wet wringing during finishing or steaming.'
+      },
+      lace_blend: {
+        entry: 'Annex I Entry 30 (Polyamide) + Entry 35 (Polyester) — descending weight order',
+        en: '70% Polyamide, 30% Polyester',
+        fr: '70% Polyamide, 30% Polyester',
+        de: '70% Polyamid, 30% Polyester',
+        cn: '车间中文备注：混纺头纱/蕾丝（示例 70% 锦纶 + 30% 涤纶）。必须按实际克重占比从高到低准确标明各成分百分比。',
+        icons: ['hand_wash', 'no_bleach', 'no_tumble', 'no_iron', 'dry_clean_gentle'],
+        careText: 'ISO 3758 baseline: Treat according to the most delicate fibre present — hand wash cold (max 30°C) or gentle dry clean (P). Do not bleach, do not tumble dry, steam vertically without direct iron pressure.',
+        warning: 'Confirm actual net weight percentages of Polyamide vs. Polyester on your final style; list fibres in descending order by weight.'
+      }
+    };
+
+    var latestSpecPlainText = '';
+    var latestPackPlainText = '';
+
+    function copyToClipboard(text, buttonEl, feedbackEl, defaultBtnLabel) {
+      function onCopied() {
+        buttonEl.textContent = 'Copied to Clipboard';
+        feedbackEl.textContent = 'Copied. Paste into your spec sheet or email to ' + EMAIL + '.';
+        window.setTimeout(function () {
+          buttonEl.textContent = defaultBtnLabel;
+        }, 2800);
+      }
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(onCopied).catch(function () {
+          fallbackCopy(text, onCopied);
+        });
+      } else {
+        fallbackCopy(text, onCopied);
+      }
+    }
+
+    function fallbackCopy(text, callback) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        callback();
+      } finally {
+        document.body.removeChild(ta);
+      }
+    }
+
+    function renderChecker() {
+      var key = fibreSelect.value;
+      var item = FIBRE_DATA[key] || FIBRE_DATA.polyamide;
+      var isPolyamide = key === 'polyamide';
+      polyamideGroup.hidden = !isPolyamide;
+
+      var enLine = isPolyamide ? ('100% ' + polyamideTerm.value) : item.en;
+      var lang = langSelect.value;
+      var hasMetal = metalYes.checked;
+      var importerVal = importerInput.value.trim() || '[Your UK/Irish Legal Entity Name & Registered Address]';
+
+      var tagLines = [enLine];
+      if (lang === 'EN_FR') {
+        tagLines.push('FR: ' + item.fr);
+      } else if (lang === 'EN_DE') {
+        tagLines.push('DE: ' + item.de);
+      }
+
+      outFibreLines.innerHTML = tagLines.map(function (line) {
+        return '<div>' + line + '</div>';
+      }).join('');
+
+      outStatuteNote.textContent = 'Statutory basis: UK-retained Regulation (EU) No 1007/2011, ' + item.entry + '.';
+      outImporterLine.textContent = 'Imported by: ' + importerVal;
+
+      if (lang === 'EN_CN') {
+        outCnNote.hidden = false;
+        outCnNote.textContent = item.cn;
+      } else {
+        outCnNote.hidden = true;
+        outCnNote.textContent = '';
+      }
+
+      outCareSymbols.innerHTML = item.icons.map(function (iconKey) {
+        var icon = CARE_ICONS[iconKey];
+        return '<div class="care-symbol-item" title="' + icon.label + '">' +
+          icon.svg +
+          '<span>' + icon.label + '</span>' +
+          '</div>';
+      }).join('');
+      outCareText.textContent = item.careText;
+
+      var checks = [
+        'Fibre wording (' + item.entry + '): ' + tagLines.join(' / ') + '. ' + item.warning,
+        'UK/Irish importer traceability: confirm legal entity name & registered address appear on the hangtag, sewn-in label, or packaging.',
+        'UK REACH Annex XVII Entry 72 (Appendix 12): Formaldehyde <= 75 mg/kg per homogeneous textile material.',
+        'UK REACH Annex XVII Entry 43: Azo dyes <= 30 mg/kg per listed aromatic amine (relevant for dyed ivory, champagne, and blush tulle).'
+      ];
+
+      if (hasMetal) {
+        checks.push('UK REACH Annex XVII Entry 27 (Metal comb/clip included): Nickel release <= 0.5 ug/cm2/week for metal parts in prolonged skin contact.');
+      } else {
+        checks.push('Metal hardware: marked textile-only (UK REACH Entry 27 nickel release check not triggered unless metal trims are added).');
+      }
+
+      outChecklist.innerHTML = checks.map(function (c) {
+        return '<li>' + c + '</li>';
+      }).join('');
+
+      var specParts = [
+        'UK/EU FIBRE LABELLING & CARE-SYMBOL SPEC',
+        'Source: Jason Yu, Suzhou bridal veil sourcing (https://bridal-veil-sourcing.pages.dev/tools/fibre-labelling-checker/)',
+        '',
+        '--- TAG WORDING ---',
+        tagLines.join('\n'),
+        'Imported by: ' + importerVal,
+        (lang === 'EN_CN' ? '\n' + item.cn : ''),
+        '',
+        '--- ISO 3758 CARE GUIDANCE ---',
+        item.careText,
+        '',
+        '--- COMPLIANCE CHECKLIST ---',
+        checks.map(function (c, i) { return (i + 1) + '. ' + c; }).join('\n')
+      ].filter(Boolean);
+
+      latestSpecPlainText = specParts.join('\n');
+
+      // Sync monetisation pack mailto & copy body with user's current selections
+      var packSubject = 'Invoice / Waitlist: Bilingual Wash-Label & Compliance Pack ($29)';
+      var packBodyLines = [
+        'Hi Jason,',
+        '',
+        'I would like to request an invoice / join the waitlist for the Bilingual Print-Ready Wash-Label & Compliance Pack ($29 one-time).',
+        '',
+        'Brand / Company: ',
+        'Country: ',
+        'Selected Label Format: ' + lang.replace('_', '+'),
+        'Primary Fibre Checked: ' + enLine + (hasMetal ? ' (with metal comb/clip)' : ' (textile only)'),
+        'Notes: '
+      ];
+      var packBody = packBodyLines.join('\r\n');
+      packMailtoBtn.setAttribute(
+        'href',
+        'mailto:' + EMAIL + '?subject=' + encodeURIComponent(packSubject) + '&body=' + encodeURIComponent(packBody)
+      );
+      latestPackPlainText = 'To: ' + EMAIL + '\nSubject: ' + packSubject + '\n\n' + packBodyLines.join('\n');
+    }
+
+    fibreSelect.addEventListener('change', renderChecker);
+    polyamideTerm.addEventListener('change', renderChecker);
+    metalYes.addEventListener('change', renderChecker);
+    metalNo.addEventListener('change', renderChecker);
+    langSelect.addEventListener('change', renderChecker);
+    importerInput.addEventListener('input', renderChecker);
+
+    copyCheckerBtn.addEventListener('click', function () {
+      copyToClipboard(latestSpecPlainText, copyCheckerBtn, checkerFeedback, 'Copy Spec & Checklist');
+    });
+
+    copyPackBtn.addEventListener('click', function () {
+      copyToClipboard(latestPackPlainText, copyPackBtn, packFeedback, 'Copy Email Request');
+    });
+
+    renderChecker();
+  })();
+  </script>
+</body>
+</html>
